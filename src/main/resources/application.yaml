@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: tollgate
+  datasource:
+    url: jdbc:postgresql://localhost:5432/tollgate
+    username: tollgate
+    password: ${DB_PASSWORD}
+    hikari:
+      connection-timeout: 5000
+      maximum-pool-size: 10
+  config:
+    import: optional:file:.env[.properties]
