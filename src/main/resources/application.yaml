@@ -10,3 +10,7 @@ spring:
       maximum-pool-size: 10
   config:
     import: optional:file:.env[.properties]
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: validate
