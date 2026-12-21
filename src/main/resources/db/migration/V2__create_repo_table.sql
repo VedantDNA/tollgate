@@ -1,0 +1,7 @@
+CREATE TABLE repo(
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    owner VARCHAR(100) NOT NULL,
+    repo_name VARCHAR(100) NOT NULL,
+    indexed_at TIMESTAMPTZ,
+    UNIQUE(owner, repo_name)
+);
