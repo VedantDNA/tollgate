@@ -1,11 +1,13 @@
 package io.github.vedantdna.tollgate.github;
 
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
+@Disabled("Calls the real GitHub API. Run by hand only.")
 public class GitHubClientTests {
 
     @Test
