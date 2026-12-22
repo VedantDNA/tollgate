@@ -1,7 +1,7 @@
-package io.github.vedantdna.tollgate;
+package io.github.vedantdna.tollgate.repository;
 
+import io.github.vedantdna.tollgate.TestcontainersConfiguration;
 import io.github.vedantdna.tollgate.entity.Repo;
-import io.github.vedantdna.tollgate.repository.RepoRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
